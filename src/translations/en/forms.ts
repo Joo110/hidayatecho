@@ -1,0 +1,70 @@
+import type { forms as arForms } from '../ar/forms';
+
+export const forms: typeof arForms = {
+  legend: 'Contact form',
+  requiredHint: 'Fields marked with * are required.',
+  optional: 'optional',
+  labels: {
+    inquiry: 'Type of request',
+    name: 'Full name',
+    organization: 'Organisation',
+    email: 'Email',
+    phone: 'Mobile number',
+    subject: 'Subject',
+    message: 'Message',
+    consent: 'I agree to my details being used to respond to my request in line with the',
+    consentLink: 'privacy policy',
+    website: 'Website',
+  },
+  placeholders: {
+    name: 'The name you would like us to use',
+    organization: 'Company or organisation name',
+    email: 'name@example.com',
+    phone: '+9665XXXXXXXX',
+    subject: 'A short title for your request',
+    message: 'Describe what you need, what you expect from the center, and the timeframe if there is one.',
+  },
+  inquiryTypes: {
+    general: { label: 'General enquiry', hint: 'Questions about the center and its services.' },
+    business: { label: 'Business enquiry', hint: 'A quotation or information about a service or product.' },
+    partnership: { label: 'Partnership request', hint: 'Technology, academic or research partnership proposals.' },
+    consultation: { label: 'Project consultation', hint: 'Discussing a technology project and defining its scope.' },
+    training: { label: 'Training request', hint: 'Training programmes for a team or an organisation.' },
+    careers: { label: 'Careers', hint: 'Questions about working at the center.' },
+  },
+  errors: {
+    required: 'This field is required.',
+    name: 'Please enter your name (at least two characters).',
+    email: 'Please enter a valid email address, such as name@example.com.',
+    phone: 'Please enter a valid number using digits only; it may start with +.',
+    message: 'Please write a message of at least 20 characters.',
+    consent: 'You need to agree to the privacy policy to send the message.',
+    summary: 'Please correct the highlighted fields and send again.',
+  },
+  delivery: {
+    mailto: 'Pressing “Send message” opens your email application with the message ready; sending is completed from there.',
+    endpoint: 'Your message is sent directly to the center’s team when you press “Send message”.',
+  },
+  submit: 'Send message',
+  submitting: 'Sending…',
+  success: {
+    title: 'Your message has been received',
+    text: 'Thank you for getting in touch. The relevant team will contact you as soon as possible.',
+  },
+  mailtoOpened: {
+    title: 'Your message is ready in your email application',
+    text: 'We opened your email application with your message in it; press “Send” there to complete it. If the application did not open, copy the message and send it from your own mailbox to',
+    openAgain: 'Open the message in your email application',
+    copy: 'Copy the message',
+    copied: 'Message copied',
+  },
+  failure: {
+    title: 'The message could not be sent',
+    text: 'We were unable to send your message. Please try again, or write to us directly at',
+  },
+  sendAnother: 'Send another message',
+  mail: {
+    subjectPrefix: 'Website request',
+    intro: 'Message sent from the contact form on the Hidaya Techo Center website.',
+  },
+};

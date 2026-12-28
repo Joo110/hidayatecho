@@ -1,0 +1,101 @@
+@theme {
+
+  --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, 'Segoe UI', Tahoma, sans-serif;
+
+  --text-display: clamp(2.625rem, 1.5rem + 4.9vw, 5.5rem);
+  --text-display--line-height: var(--lh-display);
+  --text-display--font-weight: 500;
+  --text-h1: clamp(2.375rem, 1.6rem + 3.2vw, 4.25rem);
+  --text-h1--line-height: var(--lh-heading);
+  --text-h1--font-weight: 500;
+  --text-h2: clamp(2rem, 1.45rem + 2.3vw, 3.375rem);
+  --text-h2--line-height: var(--lh-heading);
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(1.375rem, 1.2rem + 0.7vw, 1.875rem);
+  --text-h3--line-height: var(--lh-subheading);
+  --text-h3--font-weight: 600;
+  --text-lead: clamp(1.1875rem, 1.1rem + 0.45vw, 1.4375rem);
+  --text-lead--line-height: var(--lh-lead);
+  --text-figure: clamp(3.25rem, 2rem + 5vw, 6.5rem);
+  --text-figure--line-height: 1;
+  --text-figure--font-weight: 300;
+
+  --color-navy-50: #f3f6fa;
+  --color-navy-100: #e4e9f0;
+  --color-navy-200: #c8d2e0;
+  --color-navy-300: #9aaac0;
+  --color-navy-400: #6a7d99;
+  --color-navy-500: #3e5371;
+  --color-navy-600: #2b3d55;
+  --color-navy-700: #1f334d;
+  --color-navy-800: #16263c;
+  --color-navy-900: #0e1b2e;
+  --color-navy-950: #0a1422;
+
+  --color-gold-50: #fbf8ee;
+  --color-gold-100: #f7f0dc;
+  --color-gold-200: #efe2bf;
+  --color-gold-300: #e4d09b;
+  --color-gold-400: #d6bc78;
+  --color-gold-500: #c8a95a;
+  --color-gold-600: #9a7b2c;
+  --color-gold-700: #7a601c;
+  --color-gold-800: #5b4714;
+
+  --color-royal-300: #9db2de;
+  --color-royal-400: #5c79b8;
+  --color-royal-500: #34508f;
+  --color-royal-600: #233762;
+
+  --color-sand-50: #f8f6f0;
+  --color-sand-100: #f0ece1;
+  --color-sand-200: #e2dccb;
+
+  --color-ink: #14202f;
+  --color-body: #45546a;
+  --color-muted: #5c6b82;
+  --color-line: #dbe2ec;
+
+  --color-success-50: #edf7f2;
+  --color-success-600: #1f7a5a;
+  --color-danger-50: #fdf1f0;
+  --color-danger-600: #b3261e;
+  --color-notice-50: #fff8e6;
+  --color-notice-600: #8a5a00;
+
+  --radius-xs: 1px;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+
+  --shadow-card: 0 1px 2px rgb(14 27 46 / 0.04);
+  --shadow-raised: 0 2px 4px rgb(14 27 46 / 0.05), 0 28px 56px -24px rgb(14 27 46 / 0.3);
+  --shadow-header: 0 1px 0 var(--color-line), 0 16px 32px -24px rgb(14 27 46 / 0.35);
+
+  --breakpoint-3xl: 112rem;
+  --container-site: 88rem;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-trace: trace-draw 2.2s var(--ease-soft) 0.3s both;
+  --animate-spin-slow: spin 2.4s linear infinite;
+  --animate-fade-in: fade-in 0.35s var(--ease-soft) both;
+
+  @keyframes trace-draw {
+    from {
+      stroke-dashoffset: var(--trace-length, 1200);
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
