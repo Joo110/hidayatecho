@@ -44,7 +44,6 @@ export const company = {
 export const stats: Stat[] = [
   { id: 'websites', value: 30, icon: 'code', label: { ar: 'موقعًا إلكترونيًا', en: 'Websites' } },
   { id: 'technical-projects', value: 18, icon: 'cloud', label: { ar: 'مشروعًا تقنيًا', en: 'Technical projects' } },
-  { id: 'employees', value: 1000, icon: 'users', label: { ar: 'موظف', en: 'Employees' } },
 ];
 
 export const highlights: Localized[] = [

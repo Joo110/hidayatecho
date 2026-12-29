@@ -12,16 +12,6 @@ export const capabilityGroups: CapabilityGroup[] = [
     },
   },
   {
-    id: 'hardware',
-    icon: 'microchip',
-    image: 'photos/processor-pins',
-    title: { ar: 'العتاد والإلكترونيات', en: 'Hardware and electronics' },
-    description: {
-      ar: 'الأجهزة واللوحات والنماذج الأولية والمنتجات، من المواصفة إلى الوحدة المختبَرة.',
-      en: 'Devices, boards, prototypes and products, from specification to tested unit.',
-    },
-  },
-  {
     id: 'infrastructure',
     icon: 'network',
     image: 'photos/server-racks',
@@ -67,7 +57,7 @@ export const capabilities: Capability[] = [
     description: {
       ar: [
         'ميزة البرمجيات المخصصة أنها تُبنى على طريقة عمل الجهة نفسها. نطوّر تطبيقات الويب من الأساس، وننقل الأنظمة الخلفية القديمة إلى بنى حديثة، ونعيد تنظيم الواجهات القائمة لتصبح أبسط وأسرع، بكفاءة وتكلفة مدروسة.',
-        'نعمل بتقنيات Laravel وMySQL و‎C# .NET وSQL Server وAngular، ونعتمد واجهات برمجية (APIs) واضحة تسهّل التكامل مع الأنظمة الأخرى. ونساند الشركات الناشئة بنموذج عمل يقلّل المخاطر ويختصر زمن الوصول إلى السوق ويحفظ حقوق الملكية الفكرية للشيفرة.',
+        'نعمل بتقنيات Laravel وMySQL وC# .NET وSQL Server وAngular، ونعتمد واجهات برمجية (APIs) واضحة تسهّل التكامل مع الأنظمة الأخرى. ونساند الشركات الناشئة بنموذج عمل يقلّل المخاطر ويختصر زمن الوصول إلى السوق ويحفظ حقوق الملكية الفكرية للشيفرة.',
       ],
       en: [
         'The advantage of custom software is that it is built around the way the organisation itself works. We build web applications from scratch, migrate legacy back ends to modern architectures, and streamline existing front ends so they become simpler and faster, efficiently and at a considered cost.',
@@ -275,122 +265,10 @@ export const capabilities: Capability[] = [
     related: ['software-development', 'digital-platforms', 'digital-transformation'],
   },
   {
-    slug: 'hardware-engineering',
-    group: 'hardware',
-    icon: 'microchip',
-    image: 'photos/processor-pins',
-    title: { ar: 'هندسة العتاد', en: 'Hardware engineering' },
-    summary: {
-      ar: 'هندسة عتاد الحوسبة والتحكم: تحديد المواصفات، وتصميم الأجهزة والوحدات المخصصة لمهمة محددة، وتجميعها واختبارها.',
-      en: 'Engineering of computing and control hardware: specifying, designing, assembling and testing devices and units built for a defined task.',
-    },
-    description: {
-      ar: [
-        'بعض المتطلبات لا تكفي لتلبيتها الأجهزة الجاهزة وحدها. تبدأ هندسة العتاد من المهمة التي يؤديها الجهاز وظروف تشغيله، ثم تحوّلها إلى مواصفات: المعالجة والواجهات والتغذية الكهربائية والهيكل والاتصال.',
-        'نختار المكوّنات والمنصات وفق تلك المواصفات، وندمج اللوحات والوحدات والملحقات في وحدة عاملة، ونختبرها وفق المعايير المتفق عليها. وتُسلَّم كل وحدة مع مخططاتها وقائمة موادها وسجل اختبارها، ليسهل صيانتها وتكرارها وتطويرها.',
-      ],
-      en: [
-        'Some requirements cannot be met with off-the-shelf equipment alone. Hardware engineering starts from the task the device has to perform and the conditions it will work in, then turns them into a specification: processing, interfaces, power, enclosure and connectivity.',
-        'We select components and platforms against that specification, integrate boards, modules and peripherals into a working unit, and test it against the agreed criteria. Every unit is delivered with its drawings, bill of materials and test record, so that it can be maintained, repeated or developed further.',
-      ],
-    },
-    scope: {
-      ar: [
-        'تحليل المتطلبات وإعداد مواصفات العتاد',
-        'اختيار منصات الحوسبة والوحدات والمكوّنات',
-        'تصميم معمارية النظام وتحديد الواجهات',
-        'دمج اللوحات والملحقات والهياكل',
-        'تشغيل البرمجيات الثابتة والمشغّلات مع فريق البرمجيات',
-        'الاختبار الوظيفي والبيئي واختبار التحمّل',
-        'التوثيق الفني وقائمة المواد',
-      ],
-      en: [
-        'Requirements analysis and hardware specification',
-        'Selection of computing platforms, modules and components',
-        'System architecture and interface definition',
-        'Integration of boards, peripherals and enclosures',
-        'Firmware and driver bring-up with the software team',
-        'Functional, environmental and endurance testing',
-        'Technical documentation and bill of materials',
-      ],
-    },
-    outcomes: {
-      ar: [
-        'مواصفات عتاد معتمدة مع العميل',
-        'وحدة أو جهاز مجمَّع ومختبَر',
-        'مخططات وقائمة مواد وسجلات اختبار',
-        'دليل للصيانة والتطوير',
-      ],
-      en: [
-        'A hardware specification agreed with the client',
-        'An assembled and tested unit or device',
-        'Drawings, bill of materials and test records',
-        'A maintenance and development guide',
-      ],
-    },
-    related: ['electronics-engineering', 'prototyping-and-product-engineering', 'technology-product-development'],
-  },
-  {
-    slug: 'electronics-engineering',
-    group: 'hardware',
-    icon: 'circuit',
-    image: 'photos/pcb-macro',
-    title: { ar: 'هندسة الإلكترونيات', en: 'Electronics engineering' },
-    summary: {
-      ar: 'تصميم الدوائر واللوحات الإلكترونية وتطويرها: المخططات، وتصميم اللوحات المطبوعة، وبرمجة الأنظمة المدمجة، والاختبار.',
-      en: 'Design and development of electronic circuits and boards: schematics, printed circuit board layout, embedded programming and testing.',
-    },
-    description: {
-      ar: [
-        'تحوّل هندسة الإلكترونيات الوظيفة المطلوبة إلى دائرة تؤديها بموثوقية. ننطلق من المتطلبات الكهربائية إلى المخطط، ونختار المكوّنات مع مراعاة توافرها وعمرها، ونصمّم اللوحة المطبوعة مع العناية بسلامة الإشارة والتغذية والحرارة.',
-        'يلي التصميمَ تجميعُ اللوحات الأولى وتشغيلها وقياسها، وبرمجة المتحكم الدقيق أو المعالج المدمج. وما نتعلمه على طاولة الاختبار يعود إلى التصميم حتى تستوفي اللوحة مواصفاتها وتصبح جاهزة للإنتاج المتكرر.',
-      ],
-      en: [
-        'Electronics engineering turns a function into a circuit that performs it reliably. We work from the electrical requirements to the schematic, choose components with attention to availability and lifetime, and lay out the printed circuit board with signal integrity, power and heat in mind.',
-        'Design is followed by assembly of the first boards, bring-up and measurement, and programming of the microcontroller or embedded processor. What we learn at the bench goes back into the design until the board meets its specification and is ready for repeat production.',
-      ],
-    },
-    scope: {
-      ar: [
-        'تصميم الدوائر وإعداد المخططات',
-        'تصميم اللوحات المطبوعة (PCB)',
-        'اختيار المكوّنات وإعداد قائمة المواد',
-        'الأنظمة المدمجة وبرمجة المتحكمات الدقيقة',
-        'واجهات الحساسات والتغذية والاتصال',
-        'تجميع اللوحات وتشغيلها وقياسها',
-        'مراجعة التصميم والاختبار والتوثيق',
-      ],
-      en: [
-        'Circuit design and schematic capture',
-        'Printed circuit board (PCB) layout',
-        'Component selection and bill of materials',
-        'Embedded systems and microcontroller programming',
-        'Sensor, power and communication interfaces',
-        'Board assembly, bring-up and measurement',
-        'Design review, testing and documentation',
-      ],
-    },
-    outcomes: {
-      ar: [
-        'مخططات وملفات تصميم اللوحات',
-        'لوحات مجمَّعة ومختبَرة',
-        'برمجيات مدمجة مع شيفرتها المصدرية',
-        'تقارير اختبار ووثائق التصنيع',
-      ],
-      en: [
-        'Schematics and board design files',
-        'Assembled and tested boards',
-        'Embedded software with its source code',
-        'Test reports and manufacturing documentation',
-      ],
-    },
-    related: ['hardware-engineering', 'prototyping-and-product-engineering', 'research-and-development'],
-  },
-  {
     slug: 'prototyping-and-product-engineering',
-    group: 'hardware',
+    group: 'software',
     icon: 'pencil-ruler',
-    image: 'photos/bracket-drawings',
+    image: 'photos/code-markup',
     title: { ar: 'النماذج الأولية وهندسة المنتجات', en: 'Prototyping and product engineering' },
     summary: {
       ar: 'بناء نماذج أولية تثبت صلاحية الفكرة، ثم هندستها إلى منتج قابل للإنتاج والتشغيل والدعم.',
@@ -399,30 +277,28 @@ export const capabilities: Capability[] = [
     description: {
       ar: [
         'النموذج الأولي يجيب عن سؤال محدد: هل تعمل الفكرة، وفي أي ظروف؟ نبني النماذج على مراحل، من إثبات المفهوم الذي يختبر المبدأ إلى نموذج وظيفي يمكن عرضه على المستخدمين.',
-        'تبدأ هندسة المنتج حيث ينتهي النموذج الأولي. نراجع التصميم من حيث الموثوقية والتكلفة وسهولة الإنتاج، ونحدد طريقة اختبار كل وحدة، ونعدّ الوثائق التي يحتاجها المنتج ليُنتَج ويُدعَم طوال عمره.',
+        'تبدأ هندسة المنتج حيث ينتهي النموذج الأولي. نراجع التصميم من حيث الموثوقية والتكلفة وسهولة الإنتاج، ونحدد طريقة اختبار كل مكوّن، ونعدّ الوثائق التي يحتاجها المنتج ليُنتَج ويُدعَم طوال عمره.',
       ],
       en: [
         'A prototype answers a specific question: does the idea work, and under what conditions? We build prototypes in stages, from a proof of concept that tests the principle to a functional model that can be put in front of users.',
-        'Product engineering begins where the prototype ends. We revise the design for reliability, cost and ease of production, define how each unit is tested, and prepare the documentation the product needs to be produced and supported over its life.',
+        'Product engineering begins where the prototype ends. We revise the design for reliability, cost and ease of production, define how each component is tested, and prepare the documentation the product needs to be produced and supported over its life.',
       ],
     },
     scope: {
       ar: [
         'نماذج إثبات المفهوم ودراسة الجدوى',
-        'نماذج وظيفية للعتاد والبرمجيات',
-        'التصميم الميكانيكي وتصميم الهياكل',
+        'نماذج وظيفية للبرمجيات',
         'الاختبار المتكرر مع المستخدمين والمشغّلين',
         'التصميم الملائم للإنتاج وللاختبار',
-        'الدفعات التجريبية والتجارب الميدانية',
+        'الإصدارات التجريبية والتجارب الميدانية',
         'وثائق المنتج والتسليم',
       ],
       en: [
         'Proof of concept and feasibility models',
-        'Functional prototypes of hardware and software',
-        'Mechanical and enclosure design',
+        'Functional software prototypes',
         'Iterative testing with users and operators',
         'Design for production and for testing',
-        'Pilot batches and field trials',
+        'Pilot releases and field trials',
         'Product documentation and handover',
       ],
     },
@@ -430,21 +306,21 @@ export const capabilities: Capability[] = [
       ar: [
         'نموذج أولي عامل مع نتائج اختباره',
         'تصميم منتج جاهز للإنتاج',
-        'خطة اختبار لكل وحدة',
+        'خطة اختبار لكل مكوّن',
         'مجموعة وثائق المنتج كاملة',
       ],
       en: [
         'A working prototype with its test results',
         'A product design ready for production',
-        'A test plan for every unit',
+        'A test plan for every component',
         'A complete product documentation set',
       ],
     },
-    related: ['technology-product-development', 'inventions-and-innovations', 'electronics-engineering'],
+    related: ['technology-product-development', 'inventions-and-innovations', 'research-and-development'],
   },
   {
     slug: 'technology-product-development',
-    group: 'hardware',
+    group: 'software',
     icon: 'cpu',
     image: 'photos/machined-parts',
     title: { ar: 'تطوير المنتجات التقنية', en: 'Technology product development' },
@@ -496,62 +372,6 @@ export const capabilities: Capability[] = [
     },
     related: ['software-development', 'inventions-and-innovations', 'research-and-development'],
   },
-
-  {
-    slug: 'engineering-and-technical-services',
-    group: 'hardware',
-    icon: 'drafting',
-    image: 'photos/plans-desk',
-    title: { ar: 'الخدمات الهندسية والفنية', en: 'Engineering and technical services' },
-    summary: {
-      ar: 'خدمات هندسية وفنية ميدانية: التركيب والتشغيل والصيانة والفحص للأنظمة والتجهيزات التقنية.',
-      en: 'Engineering and technical field services: installing, commissioning, maintaining and inspecting technical systems and equipment.',
-    },
-    description: {
-      ar: [
-        'نساند المشاريع التقنية بخدمات هندسية وفنية تغطي التركيب والتهيئة والتشغيل والصيانة، ينفّذها مختصون وفق إجراءات موثقة.',
-        'نوثق كل عمل ميداني بمحاضر تركيب وفحص وتسليم، ونضع برامج صيانة وقائية تحافظ على جاهزية الأنظمة.',
-      ],
-      en: [
-        'We support technology projects with engineering and technical services covering installation, configuration, commissioning and maintenance, carried out by specialists to documented procedures.',
-        'We document every piece of field work with installation, inspection and handover records, and set preventive maintenance programmes that keep systems ready.',
-      ],
-    },
-    scope: {
-      ar: [
-        'التركيب والتهيئة والتشغيل',
-        'الفحص والاختبار والقبول',
-        'الصيانة الوقائية والتصحيحية',
-        'الدراسات والمخططات الفنية',
-        'إدارة المواقع والإشراف الفني',
-        'توثيق الأعمال والتسليم',
-      ],
-      en: [
-        'Installation, configuration and commissioning',
-        'Inspection, testing and acceptance',
-        'Preventive and corrective maintenance',
-        'Technical studies and drawings',
-        'Site management and technical supervision',
-        'Work documentation and handover',
-      ],
-    },
-    outcomes: {
-      ar: [
-        'أعمال منفّذة وفق مخططات معتمدة',
-        'محاضر فحص وتسليم موثقة',
-        'برنامج صيانة وقائية',
-        'سجل أصول محدَّث',
-      ],
-      en: [
-        'Work carried out to approved drawings',
-        'Documented inspection and handover records',
-        'A preventive maintenance programme',
-        'An up-to-date asset register',
-      ],
-    },
-    related: ['network-infrastructure', 'technology-infrastructure', 'integrated-technology-solutions'],
-  },
-
   {
     slug: 'information-technology',
     group: 'infrastructure',
@@ -768,7 +588,60 @@ export const capabilities: Capability[] = [
     },
     related: ['information-technology', 'network-infrastructure', 'technology-integration'],
   },
-
+  {
+    slug: 'engineering-and-technical-services',
+    group: 'infrastructure',
+    icon: 'drafting',
+    image: 'photos/plans-desk',
+    title: { ar: 'الخدمات الهندسية والفنية', en: 'Engineering and technical services' },
+    summary: {
+      ar: 'خدمات هندسية وفنية ميدانية: التركيب والتشغيل والصيانة والفحص للأنظمة والتجهيزات التقنية.',
+      en: 'Engineering and technical field services: installing, commissioning, maintaining and inspecting technical systems and equipment.',
+    },
+    description: {
+      ar: [
+        'نساند المشاريع التقنية بخدمات هندسية وفنية تغطي التركيب والتهيئة والتشغيل والصيانة، ينفّذها مختصون وفق إجراءات موثقة.',
+        'نوثق كل عمل ميداني بمحاضر تركيب وفحص وتسليم، ونضع برامج صيانة وقائية تحافظ على جاهزية الأنظمة.',
+      ],
+      en: [
+        'We support technology projects with engineering and technical services covering installation, configuration, commissioning and maintenance, carried out by specialists to documented procedures.',
+        'We document every piece of field work with installation, inspection and handover records, and set preventive maintenance programmes that keep systems ready.',
+      ],
+    },
+    scope: {
+      ar: [
+        'التركيب والتهيئة والتشغيل',
+        'الفحص والاختبار والقبول',
+        'الصيانة الوقائية والتصحيحية',
+        'الدراسات والمخططات الفنية',
+        'إدارة المواقع والإشراف الفني',
+        'توثيق الأعمال والتسليم',
+      ],
+      en: [
+        'Installation, configuration and commissioning',
+        'Inspection, testing and acceptance',
+        'Preventive and corrective maintenance',
+        'Technical studies and drawings',
+        'Site management and technical supervision',
+        'Work documentation and handover',
+      ],
+    },
+    outcomes: {
+      ar: [
+        'أعمال منفّذة وفق مخططات معتمدة',
+        'محاضر فحص وتسليم موثقة',
+        'برنامج صيانة وقائية',
+        'سجل أصول محدَّث',
+      ],
+      en: [
+        'Work carried out to approved drawings',
+        'Documented inspection and handover records',
+        'A preventive maintenance programme',
+        'An up-to-date asset register',
+      ],
+    },
+    related: ['network-infrastructure', 'technology-infrastructure', 'integrated-technology-solutions'],
+  },
   {
     slug: 'digital-transformation',
     group: 'transformation',
@@ -886,8 +759,8 @@ export const capabilities: Capability[] = [
     image: 'photos/fibre-patch',
     title: { ar: 'التكامل التقني', en: 'Technology integration' },
     summary: {
-      ar: 'ربط الأنظمة والتطبيقات والأجهزة المختلفة لتتبادل البيانات وتعمل معًا دون ازدواج.',
-      en: 'Connecting different systems, applications and devices so that they exchange data and work together without duplication.',
+      ar: 'ربط الأنظمة والتطبيقات المختلفة لتتبادل البيانات وتعمل معًا دون ازدواج.',
+      en: 'Connecting different systems and applications so that they exchange data and work together without duplication.',
     },
     description: {
       ar: [
@@ -905,7 +778,7 @@ export const capabilities: Capability[] = [
         'تصميم الواجهات البرمجية (APIs)',
         'ربط الأنظمة الداخلية والخارجية',
         'ترحيل البيانات وتوحيدها',
-        'تكامل الأجهزة والأنظمة التشغيلية',
+        'تكامل الأنظمة التشغيلية',
         'مراقبة قنوات التكامل',
       ],
       en: [
@@ -913,7 +786,7 @@ export const capabilities: Capability[] = [
         'Designing APIs',
         'Connecting internal and external systems',
         'Migrating and unifying data',
-        'Integrating devices and operational systems',
+        'Integrating operational systems',
         'Monitoring integration channels',
       ],
     },

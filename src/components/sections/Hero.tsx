@@ -8,13 +8,17 @@ import { HERO_INTERVAL, heroSlides } from '@/data/home';
 import { useLanguage } from '@/hooks/useLanguage';
 import { cn } from '@/utils/cn';
 
+const slides = heroSlides.filter(
+  (item): item is typeof item & { id: Exclude<typeof item.id, 'hardware'> } => (item.id as string) !== 'hardware',
+);
+
 export function Hero() {
   const { t } = useLanguage();
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [engaged, setEngaged] = useState(false);
-  const slide = heroSlides[index];
+  const slide = slides[index];
   const copy = t.home.hero[slide.id];
   const running = playing && !engaged && !reduce;
 
@@ -30,7 +34,7 @@ export function Hero() {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setEngaged(false);
       }}
     >
-      {heroSlides.map((item, itemIndex) => {
+      {slides.map((item, itemIndex) => {
         const active = itemIndex === index;
         return (
           <div
@@ -84,8 +88,8 @@ export function Hero() {
 
       <div className="container-site pb-8">
         <div className="flex items-stretch gap-3 sm:gap-6">
-          <div className="grid flex-1 grid-cols-5 gap-2 sm:gap-6">
-            {heroSlides.map((item, itemIndex) => {
+          <div className="grid flex-1 grid-cols-4 gap-2 sm:gap-6">
+            {slides.map((item, itemIndex) => {
               const active = itemIndex === index;
               return (
                 <button
@@ -104,7 +108,7 @@ export function Hero() {
                         key={`${item.id}-${index}`}
                         className="hero-progress block h-full bg-gold-400"
                         style={{ '--hero-interval': `${HERO_INTERVAL}s` } as CSSProperties}
-                        onAnimationEnd={() => setIndex((value) => (value + 1) % heroSlides.length)}
+                        onAnimationEnd={() => setIndex((value) => (value + 1) % slides.length)}
                       />
                     )}
                     {active && !running && <span className="block h-full bg-gold-400" />}

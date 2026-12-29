@@ -6,7 +6,7 @@ import { Icon } from '@/components/ui/Icon';
 import { Kicker, Section, SectionHeading } from '@/components/ui/Section';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { capabilities, capabilityGroups, findCapability } from '@/data/capabilities';
-import { hardwareTrack, softwareTrack } from '@/data/home';
+import { softwareTrack } from '@/data/home';
 import { networkServices } from '@/data/networks';
 import { useLanguage } from '@/hooks/useLanguage';
 import type { CapabilityGroupId } from '@/types';
@@ -92,11 +92,10 @@ export function HomeCapabilities() {
 
         <div role="tabpanel" id="capability-panel" aria-labelledby={`capability-tab-${group.id}`} tabIndex={0} className="lg:col-span-8">
           <div key={group.id} className="animate-fade-in">
-            <div className="plate-zoom relative">
-              <SmartImage image={group.image} alt="" aspect="aspect-[16/7]" sizes="(min-width: 1024px) 60vw, 100vw" />
-              <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-navy-950/85 via-navy-950/25 to-transparent" />
-              <p className="absolute inset-x-0 bottom-0 max-w-2xl p-6 text-[1.1875rem] leading-normal font-medium text-white sm:p-8">{tr(group.description)}</p>
+            <div className="aspect-[4/3] overflow-hidden bg-[#f7f7f7]">
+              <img src={`${import.meta.env.BASE_URL}logohidaya.jpeg`} alt="مركز الهداية التقني" className="h-full w-full scale-110 object-contain" />
             </div>
+            <p className="max-w-2xl py-6 text-[1.1875rem] leading-normal font-medium text-ink">{tr(group.description)}</p>
             <ul className="rule-grid border-b border-(--c-line)">
               {items.map((item) => (
                 <li key={item.slug} className="first:border-t-0">
@@ -125,9 +124,9 @@ export function HomeCapabilities() {
 function Track({ title, text, image, slugs, headingId }: { title: string; text: string; image: string; slugs: string[]; headingId: string }) {
   const { tr } = useLanguage();
   return (
-    <article aria-labelledby={headingId} className="on-dark plate-zoom relative isolate flex min-h-[34rem] flex-col justify-end overflow-hidden bg-navy-950 p-7 sm:p-11 lg:min-h-[44rem]">
+    <article aria-labelledby={headingId} className="on-dark plate-zoom relative isolate flex min-h-[34rem] flex-col justify-end overflow-hidden bg-navy-950 p-7 sm:p-11">
       <div aria-hidden="true" className="absolute inset-0 -z-20">
-        <SmartImage image={image} alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" />
+        <SmartImage image={image} alt="" fill sizes="100vw" />
       </div>
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-t from-navy-950 from-35% via-navy-950/90 via-68% to-navy-950/50" />
       <h3 id={headingId} className="text-h2 text-white">
@@ -167,9 +166,8 @@ export function HomeEngineering() {
       <div className="container-site">
         <SectionHeading id="home-engineering-title" kicker={copy.kicker} title={copy.title} text={copy.text} layout="split" />
       </div>
-      <div className="grid lg:grid-cols-2">
+      <div className="grid">
         <Track title={copy.softwareTitle} text={copy.softwareText} image="photos/code-python" slugs={softwareTrack} headingId="home-track-software" />
-        <Track title={copy.hardwareTitle} text={copy.hardwareText} image="photos/pcb-macro" slugs={hardwareTrack} headingId="home-track-hardware" />
       </div>
     </Section>
   );

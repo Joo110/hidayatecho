@@ -210,10 +210,10 @@ export const showcaseCategories: ShowcaseCategory[] = [
     image: 'photos/machined-parts',
     title: { ar: 'الحلول الهندسية', en: 'Engineering solutions' },
     description: {
-      ar: 'حلول مهندَسة لمشكلة تشغيلية بعينها، في العتاد أو البرمجيات أو كليهما.',
-      en: 'Solutions engineered for a particular operating problem, in hardware, software or both.',
+      ar: 'حلول مهندَسة لمشكلة تشغيلية بعينها، بالبرمجيات والأنظمة التقنية المناسبة لها.',
+      en: 'Solutions engineered for a particular operating problem, using the software and technical systems it calls for.',
     },
-    to: '/capabilities/hardware-engineering',
+    to: '/capabilities/integrated-technology-solutions',
   },
   {
     id: 'product-development',
