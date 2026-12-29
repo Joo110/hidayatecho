@@ -5,7 +5,7 @@ export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://hidayatecho.c
 
 export const BASE_PATH = import.meta.env.BASE_URL.replace(/\/+$/, '');
 
-export const SHOW_CONTENT_NOTES = import.meta.env.VITE_SHOW_CONTENT_NOTES !== 'false';
+export const SHOW_CONTENT_NOTES = false;
 
 export function localizePath(path: string, lang: Lang): string {
   return withLanguage(path, lang);
