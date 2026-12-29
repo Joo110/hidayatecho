@@ -27,13 +27,6 @@ export const home: typeof source = {
       primary: '软件开发',
       secondary: '查看我们的项目',
     },
-    hardware: {
-      tab: '硬件与电子',
-      title: '为任务而设计的硬件与电子系统',
-      text: '我们负责电子电路板与设备的规格定义、设计与测试，并将原型推进为可生产、可维护的产品。',
-      primary: '硬件工程',
-      secondary: '电子工程',
-    },
     innovation: {
       tab: '研究与创新',
       title: '从构想到原型，从原型到产品',
@@ -71,8 +64,6 @@ export const home: typeof source = {
     text: '我们把软件与硬件视为同一个工程问题：系统作为整体来设计，各部分相互配合进行测试。',
     softwareTitle: '软件工程',
     softwareText: '定制应用、企业解决方案和数字平台，基于 Laravel、.NET 和 Angular 构建，并连同源代码和文档一并交付。',
-    hardwareTitle: '硬件与电子工程',
-    hardwareText: '设备、电子电路板与原型，从规格和设计到完成组装、测试并形成文档的成品单元。',
   },
   networks: {
     kicker: '网络与基础设施',

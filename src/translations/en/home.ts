@@ -28,13 +28,6 @@ export const home: typeof arHome = {
       primary: 'Software development',
       secondary: 'See our projects',
     },
-    hardware: {
-      tab: 'Hardware and electronics',
-      title: 'Hardware and electronics engineered for the task',
-      text: 'We specify, design and test electronic boards and devices, and take prototypes through to products that can be produced and supported.',
-      primary: 'Hardware engineering',
-      secondary: 'Electronics engineering',
-    },
     innovation: {
       tab: 'Research and innovation',
       title: 'From idea to prototype, from prototype to product',
@@ -72,8 +65,6 @@ export const home: typeof arHome = {
     text: 'We treat software and hardware as one engineering problem: the system is designed as a whole and each part is tested against the other.',
     softwareTitle: 'Software engineering',
     softwareText: 'Custom applications, enterprise solutions and digital platforms, built on Laravel, .NET and Angular and delivered with their source code and documentation.',
-    hardwareTitle: 'Hardware and electronics engineering',
-    hardwareText: 'Devices, electronic boards and prototypes, taken from specification and design to assembled, tested and documented units.',
   },
   networks: {
     kicker: 'Networks and infrastructure',

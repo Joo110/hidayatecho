@@ -27,13 +27,6 @@ export const home: typeof source = {
       primary: 'Software\u00ADentwicklung',
       secondary: 'Unsere Projekte ansehen',
     },
-    hardware: {
-      tab: 'Hardware und Elektronik',
-      title: 'Hardware und Elektronik, für die Aufgabe entwickelt',
-      text: 'Wir spezifizieren, entwerfen und prüfen elektronische Baugruppen und Geräte und führen Prototypen bis zu Produkten, die gefertigt und betreut werden können.',
-      primary: 'Hardware-Engineering',
-      secondary: 'Elektronik\u00ADentwicklung',
-    },
     innovation: {
       tab: 'Forschung und Innovation',
       title: 'Von der Idee zum Prototyp, vom Prototyp zum Produkt',
@@ -71,8 +64,6 @@ export const home: typeof source = {
     text: 'Wir behandeln Software und Hardware als eine gemeinsame Ingenieur\u00ADaufgabe: Das System wird als Ganzes entworfen, und jedes Teil wird gegen das andere geprüft.',
     softwareTitle: 'Software-Engineering',
     softwareText: 'Individuelle Anwendungen, Unternehmens\u00ADlösungen und digitale Plattformen, entwickelt mit Laravel, .NET und Angular und geliefert mit Quellcode und Dokumentation.',
-    hardwareTitle: 'Hardware- und Elektronik\u00ADentwicklung',
-    hardwareText: 'Geräte, elektronische Baugruppen und Prototypen, von Spezifikation und Entwurf bis zu bestückten, geprüften und dokumentierten Einheiten.',
   },
   networks: {
     kicker: 'Netzwerke und Infrastruktur',

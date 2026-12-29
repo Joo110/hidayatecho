@@ -27,13 +27,6 @@ export const home: typeof source = {
       primary: 'Développement logiciel',
       secondary: 'Voir nos projets',
     },
-    hardware: {
-      tab: 'Matériel et électronique',
-      title: 'Du matériel et de l’électronique conçus pour la mission',
-      text: 'Nous spécifions, concevons et testons des cartes et des appareils électroniques, et menons les prototypes jusqu’à des produits qui peuvent être fabriqués et maintenus.',
-      primary: 'Ingénierie matérielle',
-      secondary: 'Ingénierie électronique',
-    },
     innovation: {
       tab: 'Recherche et innovation',
       title: 'De l’idée au prototype, du prototype au produit',
@@ -71,8 +64,6 @@ export const home: typeof source = {
     text: 'Nous traitons le logiciel et le matériel comme un seul problème d’ingénierie : le système est conçu comme un tout et chaque partie est testée par rapport à l’autre.',
     softwareTitle: 'Ingénierie logicielle',
     softwareText: 'Applications sur mesure, solutions d’entreprise et plateformes numériques, développées avec Laravel, .NET et Angular et livrées avec leur code source et leur documentation.',
-    hardwareTitle: 'Ingénierie matérielle et électronique',
-    hardwareText: 'Appareils, cartes électroniques et prototypes, de la spécification et de la conception jusqu’à des unités assemblées, testées et documentées.',
   },
   networks: {
     kicker: 'Réseaux et infrastructure',
